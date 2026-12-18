@@ -21,12 +21,12 @@
 
 <!-- end custom head snippets -->
 
-
 {% if page.url == '/about-me/' or page.url == '/publications/' or page.url == '/teaching/' %}
 <style>
   @media screen and (min-width: 64em) {
     #main > .archive, #main > .page {
-      padding-left: 8.5%;
+      /* Keep the home page gutter beside the fixed sidebar. */
+      padding-left: calc(min(15.254vw, 250px) - 11.017%);
     }
   }
 </style>
