@@ -73,3 +73,18 @@ redirect_from:
   }
 })();
 </script>
+
+
+<script>
+(function () {
+  const heading = document.querySelector('#main .author__name');
+  if (!heading || heading.children.length) return;
+  const label = heading.textContent.trim();
+  const start = label.indexOf('/');
+  if (start < 1) return;
+  const ipa = document.createElement('span');
+  ipa.textContent = label.slice(start);
+  ipa.style.cssText = 'display:block;white-space:nowrap;font-size:85%;margin-top:.2em';
+  heading.replaceChildren(label.slice(0, start).trim(), ipa);
+})();
+</script>
