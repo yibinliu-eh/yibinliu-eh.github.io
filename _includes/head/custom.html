@@ -20,3 +20,14 @@
 <meta name="theme-color" content="var(--global-bg-color)"/>
 
 <!-- end custom head snippets -->
+
+
+{% if page.url == '/about-me/' or page.url == '/publications/' or page.url == '/teaching/' %}
+<style>
+  @media screen and (min-width: 64em) {
+    #main > .archive, #main > .page {
+      padding-left: 8.5%;
+    }
+  }
+</style>
+{% endif %}
